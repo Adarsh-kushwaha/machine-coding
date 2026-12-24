@@ -1,0 +1,55 @@
+table {
+  width: auto;
+  table-layout: fixed; /* column widths don't change with content */
+  border-collapse: collapse;
+  border: 2px solid rgb(140 140 140);
+  font-family: sans-serif;
+  font-size: 1rem;
+}
+
+thead {
+  background-color: antiquewhite;
+  color: black;
+}
+
+th,
+td {
+  border: 1px solid rgb(160 160 160);
+  padding: 8px 10px;
+  text-align: left;
+}
+
+th {
+  cursor: pointer;
+  user-select: none;
+}
+.search-box{
+  padding: 14px 0px;
+}
+
+.search-box input{
+  padding: 8px 14px;
+  width: 250px;
+  border: 2px solid rgb(226, 226, 255);
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.filter{
+  padding: 14px 0px;
+}
+
+.filter label{
+   font-size: 16px;
+  font-weight: 500;
+  padding-right: 8px;
+}
+
+.filter select{
+  padding: 8px;
+  width: 150px;
+  border: 2px solid rgb(226, 226, 255);
+  border-radius: 12px;
+}
+
